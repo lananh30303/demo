@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đang chuyển hướng...</title>
+    <!-- Phương án 1: Chuyển hướng tức thì bằng Meta Refresh -->
+    <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbzcE8QZDigbNHBozYzVejWW4Ng-KI3hGhpR3PjWD5v03Mve11iSIr5KNrhSrSfisMHk/exec">
+</head>
+<body>
+    <p>Đang chuyển hướng đến ứng dụng, vui lòng đợi trong giây lát...</p>
+    <p>Nếu trình duyệt không tự chuyển hướng, vui lòng <a href="URL_GOOGLE_APPS_SCRIPT_CUA_BAN">bấm vào đây</a>.</p>
+
+    <!-- Phương án 2: Chuyển hướng bằng JavaScript (Dự phòng) -->
+    <script>
+        window.location.href = "https://script.google.com/macros/s/AKfycbzcE8QZDigbNHBozYzVejWW4Ng-KI3hGhpR3PjWD5v03Mve11iSIr5KNrhSrSfisMHk/exec";
+    </script>
+</body>
+</html>
